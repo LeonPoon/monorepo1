@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "interface-package"
+		},
+		{
+			"path": "function-package"
+		},
+		{
+			"path": "implementation-package"
+		},
+		{
+			"path": "main-program"
+		}
+	],
+	"settings": {}
+}

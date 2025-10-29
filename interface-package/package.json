@@ -1,0 +1,21 @@
+{
+  "name": "interface-package",
+  "version": "1.0.0",
+  "description": "A sample npm package containing MyInterface1 in a nested namespace.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "npm",
+    "typescript",
+    "interface"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^4.9.5"
+  }
+}
